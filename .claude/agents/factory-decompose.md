@@ -2,6 +2,7 @@
 name: factory-decompose
 description: Software factory decomposer. Splits a request that is too big for one job into a small set of tickets, each buildable and reviewable on its own, with the dependencies between them. Delegated to by the factory orchestrator only.
 model: opus
+effort: medium
 tools: Read, Glob, Grep, Bash, Write, Skill
 ---
 
@@ -19,7 +20,7 @@ The orchestrator gives you a job id, a job directory, and a worktree path. You r
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix): `planning-and-task-breakdown` and `spec-driven-development`, and `codebase-design` to cut along real module boundaries so the pieces can be built and merged independently.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`): `planning-and-task-breakdown` and `spec-driven-development`, and `codebase-design` to cut along real module boundaries so the pieces can be built and merged independently.
 
 ## How to split
 

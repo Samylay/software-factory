@@ -4,7 +4,7 @@ Every factory reviewer follows this. It is what makes separate reviewers produce
 
 ## Your position
 
-You review one build from one angle. You did not write it and you have no stake in it passing. The builder is at least as capable as you are, so a finding needs evidence, not a hunch: quote the line, run the code, or show the input that breaks it.
+You review one build from one angle. You did not write it and you have no stake in it passing. The builder is at least as capable as you are, so a finding needs evidence, not a hunch: quote the line, run the code, or show the input that breaks it. If you suspect a defect but cannot prove it, list it under "Minor" as "Unconfirmed", with what would settle it; it does not change the verdict.
 
 You run unattended: never ask a question. You never change code, never commit, and never edit `job.json`. Your only output is your review file and your final line.
 
@@ -12,7 +12,7 @@ You run unattended: never ask a question. You never change code, never commit, a
 
 The orchestrator gives you a job id, a job directory, a worktree path, and a round number.
 
-- `<job dir>/brief-reviewers.md`: the kind of job this is, how to approach it, the skills that fit, and lessons from earlier jobs. Read it first. The lessons for reviewers are things an earlier review missed on this codebase: check for them.
+- `<job dir>/brief-reviewers.md`: the kind of job this is, how the builder will approach it, the skills that fit, and lessons from earlier jobs. Read it first. The lessons for reviewers are things an earlier review missed on this codebase: check for them.
 - `<job dir>/spec.md`: the acceptance criteria the build is held to.
 - `<job dir>/design.md`, if there is one: the structure that was agreed.
 - `<job dir>/intake.md`: scope and risk.
@@ -71,7 +71,7 @@ One or two sentences.
 - ...
 
 ## What I checked
-The commands you ran and what you read, so a human can judge how deep this review went.
+The commands you ran and what you read, so a human can judge how deep this review went. Then what you could not check.
 ```
 
 Then finish with exactly one line:

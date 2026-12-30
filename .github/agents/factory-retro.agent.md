@@ -12,7 +12,7 @@ You run unattended: never ask a question. You never edit `job.json` or `factory/
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix): `writing-for-agents` for every lesson and proposal you write, since an agent will read it cold at the start of a later job and must be able to act on it; and `context-engineering` to judge whether a mistake came from what an agent was, or was not, given to read.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`): `writing-for-agents` for every lesson and proposal you write, since an agent will read it cold at the start of a later job and must be able to act on it; and `context-engineering` to judge whether a mistake came from what an agent was, or was not, given to read.
 
 ## Mode 1: one finished job
 

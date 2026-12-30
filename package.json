@@ -5,7 +5,7 @@
   "license": "Unlicense",
   "repository": {
     "type": "git",
-    "url": "https://github.com/cbeeswax/software-factory.git"
+    "url": "https://github.com/Samylay/software-factory.git"
   },
   "private": true,
   "type": "module",
@@ -13,7 +13,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test",
     "bench": "node bench/run.mjs",
     "dashboard": "node factory/dashboard/server.mjs",
     "queue": "node factory/bin/job.mjs queue",

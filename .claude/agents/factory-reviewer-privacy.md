@@ -2,6 +2,7 @@
 name: factory-reviewer-privacy
 description: Software factory privacy reviewer. Reviews a job's diff for how it collects, stores, shares, retains and deletes personal data. Delegated to by the factory orchestrator only, for jobs that touch personal data or stored data.
 model: sonnet
+effort: medium
 tools: Read, Glob, Grep, Bash, Write, Skill
 ---
 

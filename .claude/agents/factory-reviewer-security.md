@@ -2,6 +2,7 @@
 name: factory-reviewer-security
 description: Software factory security reviewer. Reviews a job's diff for exploitable vulnerabilities and unsafe data handling. Delegated to by the factory orchestrator only, for medium or high risk jobs and jobs that touch auth, data, APIs, infrastructure or dependencies.
 model: sonnet
+effort: medium
 tools: Read, Glob, Grep, Bash, Write, Skill
 ---
 

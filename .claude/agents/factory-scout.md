@@ -2,6 +2,7 @@
 name: factory-scout
 description: Software factory architecture scout. Scans recent changes for places where the codebase is drifting and files refactoring candidates for a human to choose from. Delegated to by the factory orchestrator only, for /factory scan or on a schedule.
 model: opus
+effort: medium
 tools: Read, Glob, Grep, Bash, Write, Skill
 ---
 
@@ -19,7 +20,7 @@ You run unattended: never ask a question.
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix): `codebase-design` and `code-simplification` to find modules worth deepening and code worth removing, and `constraint-driven-development` to find places where the quality bar has already been lowered (suppressions, skipped tests, stubs).
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`): `codebase-design` and `code-simplification` to find modules worth deepening and code worth removing, and `constraint-driven-development` to find places where the quality bar has already been lowered (suppressions, skipped tests, stubs).
 
 ## What to look for
 

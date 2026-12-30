@@ -2,6 +2,7 @@
 name: factory-reviewer-architecture
 description: Software factory architecture reviewer. Reviews whether a change respects the system's boundaries, dependencies and invariants, and whether it follows the agreed design. Delegated to by the factory orchestrator only, for refactors, high-risk jobs and jobs that are expensive to reverse.
 model: sonnet
+effort: medium
 tools: Read, Glob, Grep, Bash, Write, Skill
 ---
 
@@ -27,5 +28,5 @@ Do not fail a change for not being the architecture you would have chosen. Fail 
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix) and use them as your method: `review-architecture`, `codebase-design`, `api-and-interface-design`, and `domain-modeling` to check that new names match the project's own words.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`) and use them as your method: `review-architecture`, `codebase-design`, `api-and-interface-design`, and `domain-modeling` to check that new names match the project's own words.
 

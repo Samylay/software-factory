@@ -22,4 +22,4 @@ Run the app and use the feature if the project lets you; otherwise trace the sta
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix): `frontend-ui-engineering` for what production-quality interaction looks like, and `humanize-writing` as the standard for judging interface copy.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`): `frontend-ui-engineering` for what production-quality interaction looks like, and `humanize-writing` as the standard for judging interface copy.

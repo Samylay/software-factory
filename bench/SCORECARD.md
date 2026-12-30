@@ -34,13 +34,13 @@ Planted problems detected: 42 of 54; false positives: 0 of 32; replay findings: 
 
 | Measure | Value |
 |---|---|
-| Brief, approver | 2701 bytes, 49 lines |
-| Brief, builder | 1628 bytes, 31 lines |
-| Brief, design | 1479 bytes, 30 lines |
-| Brief, grill | 1396 bytes, 25 lines |
-| Brief, intake | 1234 bytes, 24 lines |
-| Brief, reviewers | 1404 bytes, 25 lines |
-| Brief, spec | 1569 bytes, 31 lines |
+| Brief, approver | 2741 bytes, 49 lines |
+| Brief, builder | 1612 bytes, 31 lines |
+| Brief, design | 1477 bytes, 30 lines |
+| Brief, grill | 1354 bytes, 25 lines |
+| Brief, intake | 1192 bytes, 24 lines |
+| Brief, reviewers | 1362 bytes, 25 lines |
+| Brief, spec | 1567 bytes, 31 lines |
 | Round-2 reviewer is told to read | 148 bytes (the change since round 1 is 148 bytes; the whole diff is 2585 bytes) |
 | First failure on line 1 of 1,000 lines of check output | kept (gate file holds 4132 bytes) |
 | Failing test named from 1,000 lines of node --test output | kept (gate file holds 3921 bytes) |

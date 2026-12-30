@@ -42,11 +42,12 @@ For a reviewer only, add its own range from its entry in `NEXT:` before `Follow 
 
 ## Before the first job: skills
 
-Run `node factory/bin/skills.mjs ensure` once at the start of a run. It checks that the skills the agents rely on are installed and installs any that are missing into `.claude/skills`, which both Claude Code and Copilot read.
+Run `node factory/bin/skills.mjs ensure` once at the start of a run. It reports which of the skills the agents can use are missing. It installs them into `.claude/skills`, which both Claude Code and Copilot read, only when `skills.autoInstall` is on in `factory/factory.config.json`.
 
 - `"ok": true` with nothing installed: carry on.
 - Something was installed: tell the user which skills were added, that they should be committed so everyone has them, and that they load from the next session. Carry on; this run uses the agents' built-in fallback instructions.
-- An error: tell the user what failed and carry on. The factory works without the skills, at lower quality.
+- The error says `skills.autoInstall` is off: that is the chosen setting. Name the missing skills once in the final report and carry on.
+- Any other error: tell the user what failed and carry on. The agents' own instructions are enough to work without the skills.
 
 ## Commands
 
@@ -63,7 +64,7 @@ The user's words after `/factory` are free-form. Map them to one of these:
 | feedback or a decision about a job | `job.mjs feedback <job> "<their words>"`, then keep running that job. |
 | `reject 12` | `job.mjs reject 12 --reason "<why>"`. |
 | `collect` | `node factory/bin/collect.mjs`, then report what was filed. |
-| `skills` | `node factory/bin/skills.mjs check`, and `ensure` if they ask you to install. |
+| `skills` | `node factory/bin/skills.mjs check`. If they ask you to install, run `ensure`; if `skills.autoInstall` is off, say so and let them decide. |
 | `dashboard` | Start `node factory/dashboard/server.mjs` in the background and give the user the URL. |
 | `scan` | Delegate to the `factory-scout` agent. If it wrote a note to `factory/inbox`, run the collector so it becomes a ticket for the human to triage. |
 | `design`, or a request to change how the factory itself works | Load the `software-factory` skill and the `grilling` skill if you have them, read `factory/DESIGN.md`, and grill the user about the change in that skill's terms (task, trigger, run, runner, and the service slots). Answer its five questions for any task you add. Update `factory/DESIGN.md` with what is decided; changes to the factory's code go through a human. |

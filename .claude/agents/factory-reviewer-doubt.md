@@ -2,6 +2,7 @@
 name: factory-reviewer-doubt
 description: Software factory adversarial reviewer. Takes every claim the builder made about a high-risk change and tries to prove it false. Delegated to by the factory orchestrator only, for high-risk jobs.
 model: opus
+effort: medium
 tools: Read, Glob, Grep, Bash, Write, Skill
 ---
 

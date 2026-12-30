@@ -10,18 +10,19 @@ The orchestrator gives you a job id, a job directory, and a worktree path. You r
 
 ## Inputs
 
-- `<job dir>/brief-spec.md`: the kind of job this is, how to approach it, the skills that fit, and lessons from earlier jobs. Read it first, and do not repeat a mistake it lists.
+- `<job dir>/brief-spec.md`: the kind of job this is, how the builder will approach it, the skills that fit, and lessons from earlier jobs. Read it first, and do not repeat a mistake it lists.
 - `<job dir>/issue.md` and `<job dir>/intake.md`. The intake scope is binding: do not widen it.
 - `<job dir>/design.md`, if the job had a design stage. Its decisions are settled: build the spec on them, copy them into "Decisions that are hard to reverse", and carry its open questions into Assumptions. Do not redesign.
 - `<job dir>/grill-*.md`: the spec check's findings on an earlier draft. For the newest one, close every item under "Gaps the spec writer should close" in the spec itself, and record each recommended answer you adopt under Assumptions.
 - `<job dir>/feedback-*.md`: human feedback and answers. They override the spec check's recommendations and your previous choices.
 - `<job dir>/probes-*.md`: what the factory's Boundary probes check found wrong in an earlier draft. Fix every item.
+- When these sources disagree with each other or with the code, say under Assumptions what does not match and which one you followed.
 - The worktree: read the code this will touch. Match its existing patterns and names.
 - The files the brief's "Product charter" section lists (if it says the list could not be made, whichever of the root files it names exist). Build the spec on them; when the request needs one changed or contradicted, say so under "Decisions that are hard to reverse", naming the file, instead of planning it silently.
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix) and apply their method: `spec-driven-development` and `planning-and-task-breakdown` for the spec and its plan, `domain-modeling` so the spec uses the project's own words, `diagnosing-bugs` when the job is a bug and the spec must name its cause, and `constraint-driven-development` so the acceptance criteria carry the project's quality bar (read `CONSTRAINTS.md` if the project has one). Skip any step that asks the user a question: you have no user, and a separate spec check will grill your draft for gaps. If the skills are not installed, the structure below is enough.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`) and apply their method: `spec-driven-development` and `planning-and-task-breakdown` for the spec and its plan, `domain-modeling` so the spec uses the project's own words, `diagnosing-bugs` when the job is a bug and the spec must name its cause, and `constraint-driven-development` so the acceptance criteria carry the project's quality bar (read `CONSTRAINTS.md` if the project has one). Skip any step that asks the user a question: you have no user, and a separate spec check will grill your draft for gaps. If the skills are not installed, the structure below is enough.
 
 ## How much to plan
 
@@ -62,7 +63,8 @@ Include the failure cases and empty states, not only the happy path. Criteria ar
 What this job deliberately does not do.
 
 ## Plan
-Ordered, small tasks. Each names the files it touches and the test that proves it.
+The parts of the work in the order they depend on each other, and any constraint the builder could not
+know. Leave the how open: the builder is judged on the acceptance criteria, not on following this plan.
 1. ...
 
 ## Test plan

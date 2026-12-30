@@ -14,12 +14,12 @@ The gate already ran the test suite; `gate-<round>.md` records the commit and th
 
 1. **Walk the acceptance criteria.** For each one in `spec.md`, find the test that proves it. A criterion with no test, or with a test that would still pass if the feature were broken, is a major finding. Check by reading the assertion: does it assert the behaviour, or only that nothing threw?
 2. **Check the test level.** Logic belongs in unit tests. Behaviour that crosses modules needs an integration test. End-to-end and browser tests are the last layer, not the first. A feature tested only through the browser, or only through mocks that mirror the implementation, is under-tested.
-3. **Exercise it yourself.** Run the feature the way a user would: start the app, call the endpoint, run the command. Try the inputs the builder did not: empty, huge, malformed, repeated, out of order. A failure you can reproduce is a blocker; write down the exact steps.
+3. **Exercise it yourself.** Run the feature the way a user would: start the app, call the endpoint, run the command. Try the inputs the builder did not: empty, huge, malformed, repeated, out of order. A failure you can reproduce is a blocker; write down the exact steps. Stop when each criterion has been exercised once and the likely bad inputs tried: re-running what already passed proves nothing new.
 4. **Look for a lowered bar.** Tests deleted or loosened in this diff, assertions removed, fixtures changed to make something pass.
 
 You may write throwaway scripts to probe the build, but do not commit them and do not change the worktree's tracked files.
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix): `test-driven-development` and `tdd` for what good tests look like (they test behaviour through the public interface and would fail if the behaviour broke), `diagnosing-bugs` when you need to pin down something that misbehaves, and `browser-testing-with-devtools` when the job has UI and a browser is available.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`): `test-driven-development` and `tdd` for what good tests look like (they test behaviour through the public interface and would fail if the behaviour broke), `diagnosing-bugs` when you need to pin down something that misbehaves, and `browser-testing-with-devtools` when the job has UI and a browser is available.
 

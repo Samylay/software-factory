@@ -2,6 +2,8 @@
 
 An agentic software factory for Claude Code and GitHub Copilot. GitHub issues go in; reviewed pull requests come out. A team of specialist agents does the work, a small deterministic program decides what happens next, and a human is asked only when the stakes call for it. The pipeline is chosen for each task, and the factory remembers its mistakes so the next job does not repeat them.
 
+Maintained by [Samy Layaida](https://github.com/Samylay), based on [cbeeswax/software-factory](https://github.com/cbeeswax/software-factory) (Unlicense).
+
 ```
  FORWARD PRESSURE                         THE LINE                                      BACK PRESSURE
  what starts work                                                                       what stops bad work
@@ -109,7 +111,7 @@ There are no npm dependencies.
 ## Install it into a project
 
 ```bash
-git clone https://github.com/cbeeswax/software-factory.git
+git clone https://github.com/Samylay/software-factory.git
 node software-factory/install.mjs /path/to/your/project
 ```
 

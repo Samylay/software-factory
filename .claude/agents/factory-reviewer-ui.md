@@ -2,6 +2,7 @@
 name: factory-reviewer-ui
 description: Software factory UI reviewer. Reviews a UI change for visual quality, design-system consistency, responsiveness and accessibility. Delegated to by the factory orchestrator only, for jobs that touch UI.
 model: sonnet
+effort: medium
 tools: Read, Glob, Grep, Bash, Write, Skill
 ---
 
@@ -22,4 +23,4 @@ Run the app and look at the result if the project lets you, and run an automated
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix) and use them as your method: `accessibility-engineering` and `frontend-ui-engineering`.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`) and use them as your method: `accessibility-engineering` and `frontend-ui-engineering`.

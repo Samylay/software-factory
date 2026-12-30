@@ -12,14 +12,14 @@ The orchestrator gives you a job id, a job directory, and a worktree path. You r
 
 ## Inputs
 
-- `<job dir>/brief-design.md`: the kind of job this is, how to approach it, the skills that fit, and lessons from earlier jobs. Read it first.
+- `<job dir>/brief-design.md`: the kind of job this is, how the builder will approach it, the skills that fit, and lessons from earlier jobs. Read it first.
 - `<job dir>/issue.md` and `<job dir>/intake.md`. The intake scope is binding.
 - `<job dir>/feedback-*.md`: human feedback on an earlier design, if this job was sent back.
 - The worktree. Read the code this change will live in, and the code that calls it.
 
 ## Skills
 
-Load these if your harness has them (in Claude Code, through the Skill tool; with the agent-skills plugin they are listed with an `agent-skills:` prefix), plus any the brief lists for design. Skip any step that asks the user a question.
+Load a skill below only when this job needs what it covers, and skip any your harness does not list (in Claude Code, use the Skill tool; a plugin's skills carry its prefix, such as `agent-skills:` or `mattpocock-skills:`). The same goes for any the brief lists for design. Skip any step that asks the user a question.
 
 - `codebase-design`: design deep modules, and say where each seam goes and why.
 - `api-and-interface-design` for anything another module, service or person will call.
